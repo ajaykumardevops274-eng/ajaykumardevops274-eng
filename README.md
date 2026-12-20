@@ -2,12 +2,7 @@
 
 <img src="./assets/azure-devops-banner.svg" alt="Ajay Kumar - Azure Cloud and DevOps Engineer" width="100%" />
 
-### Hi, I'm Ajay Kumar 👋
-### Azure Cloud & DevOps Engineer | Terraform | Platform Engineering | DevSecOps
-
 **10 years in IT & infrastructure operations · 4+ years focused on Azure and DevOps**
-
-Building secure, repeatable cloud infrastructure, automated delivery pipelines and reliable operations.
 
 📍 Gurugram, India &nbsp; | &nbsp; 🌐 [Explore my repositories](https://github.com/ajaykumardevops274-eng?tab=repositories)
 
