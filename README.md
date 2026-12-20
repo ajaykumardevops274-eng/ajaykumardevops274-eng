@@ -1,6 +1,8 @@
 <div align="center">
 
-# Hi, I'm Ajay Kumar 👋
+<img src="./assets/azure-devops-banner.svg" alt="Ajay Kumar - Azure Cloud and DevOps Engineer" width="100%" />
+
+### Hi, I'm Ajay Kumar 👋
 ### Azure Cloud & DevOps Engineer | Terraform | Platform Engineering | DevSecOps
 
 **10 years in IT & infrastructure operations · 4+ years focused on Azure and DevOps**
