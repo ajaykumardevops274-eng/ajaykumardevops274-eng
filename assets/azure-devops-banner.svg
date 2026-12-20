@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ajay Kumar Azure Cloud and DevOps Engineer banner">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071426"/><stop offset=".55" stop-color="#0a2850"/><stop offset="1" stop-color="#064b75"/></linearGradient><linearGradient id="a"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#60a5fa" stroke-opacity=".1"/></pattern></defs>
+<rect width="1200" height="320" rx="16" fill="url(#bg)"/><rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+<g fill="none" stroke="#38bdf8" stroke-opacity=".3" stroke-width="2"><path d="M0 70H130L200 140H310"/><path d="M1200 80H1050L980 145H890"/><path d="M0 260H170L235 200H315"/><path d="M1200 255H1060L985 208H895"/></g>
+<g stroke="#38bdf8" fill="#0c3055" stroke-width="2"><rect x="44" y="116" width="90" height="118" rx="7"/><rect x="144" y="143" width="56" height="91" rx="6"/><rect x="1040" y="124" width="100" height="112" rx="7"/></g>
+<g stroke="#22d3ee" stroke-width="3"><path d="M56 141H121M56 167H121M56 193H121M56 219H121M1053 148H1128M1053 174H1128M1053 200H1128"/></g>
+<g fill="#22d3ee"><circle cx="200" cy="140" r="5"/><circle cx="980" cy="145" r="5"/><circle cx="235" cy="200" r="5"/><circle cx="985" cy="208" r="5"/></g>
+<text x="600" y="106" font-family="Arial,Helvetica,sans-serif" font-size="49" font-weight="700" fill="#ffffff" text-anchor="middle">AJAY KUMAR</text>
+<text x="600" y="151" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="600" fill="#67e8f9" text-anchor="middle">AZURE CLOUD &amp; DEVOPS ENGINEER</text>
+<rect x="320" y="177" width="560" height="1" fill="#38bdf8" opacity=".6"/>
+<text x="600" y="210" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#dbeafe" text-anchor="middle">TERRAFORM  •  AZURE DEVOPS  •  KUBERNETES  •  DEVSECOPS</text>
+<text x="600" y="249" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#93c5fd" text-anchor="middle">Secure Infrastructure  |  Automated Delivery  |  Reliable Operations</text>
+</svg>
