@@ -1,117 +1,72 @@
+# Ajay Kumar | Azure Cloud & DevOps Engineer
 
-# Hi there! 👋 I'm Ajay Kumar
+**Azure • Terraform • CI/CD • Kubernetes • DevSecOps**
 
-### 🚀 Azure Cloud & DevOps Engineer
-**Terraform | Azure DevOps | CI/CD | Docker | Kubernetes | DevSecOps**
+Cloud and DevOps engineer with a background in infrastructure operations, automation, and Azure platform engineering. I focus on repeatable infrastructure, secure delivery pipelines, and operational reliability.
 
-📍 Gurugram, Haryana, India
+📍 Gurugram, India · [GitHub repositories](https://github.com/ajaykumardevops274-eng?tab=repositories)
 
----
+## Engineering focus
 
-## 👨‍💻 About Me
+- **Infrastructure as Code:** Terraform modules, environment separation, Azure Storage remote state, drift detection
+- **Delivery automation:** Azure DevOps YAML, validation and plan/apply workflows, approvals, branch policies
+- **Azure architecture:** VNets, subnets, NSGs, hub-and-spoke patterns, private connectivity, identity and RBAC
+- **DevSecOps:** Checkov, tfsec, Gitleaks, Trivy, least-privilege authentication
+- **Containers and operations:** Docker, AKS, Helm, Azure Monitor, Log Analytics and incident troubleshooting
 
-I am an Azure Cloud & DevOps Engineer with 10 years of overall IT experience, including 5+ years of experience in Cloud Infrastructure and DevOps.
+## Featured repositories
 
-I specialize in designing, provisioning, securing, and automating Azure infrastructure using Terraform and Azure DevOps.
+| Project | What to explore |
+| --- | --- |
+| [Terraform Multi-Environment Infrastructure](https://github.com/ajaykumardevops274-eng/azure-terraform-multi-environment-infrastructure) | Terraform infrastructure and environment-specific deployment patterns; inspect the repository's feature branch for current lab work |
+| [Terraform Modules](https://github.com/ajaykumardevops274-eng/Terraform-Module) | Resource group, networking and storage exercises; reusable IaC foundations |
+| [Azure Terraform Lab](https://github.com/ajaykumardevops274-eng/Terraform-Azure-Lab) | Hands-on Azure infrastructure experiments |
+| [Azure Landing Zone Lab](https://github.com/ajaykumardevops274-eng/Terraform-landing-zone-17-08-2026) | Landing-zone infrastructure learning and architecture documentation |
+| [Infrastructure Pipeline Lab](https://github.com/ajaykumardevops274-eng/New-infra-pipeline-23-08-26) | Pipeline experimentation and automation |
+| [GitHub Actions Learning](https://github.com/ajaykumardevops274-eng/Githubaction_Learning) | GitHub Actions learning exercises |
 
-- ☁️ Working with Microsoft Azure Cloud Infrastructure
-- 🏗️ Building reusable Terraform Parent-Child Modules
-- 🔄 Designing multi-stage Azure DevOps YAML Pipelines
-- 🔐 Implementing DevSecOps and Infrastructure Security
-- 🐳 Working with Docker, Kubernetes, and Azure AKS
-- 🌐 Managing Azure Networking and Cloud Security
-- 📊 Implementing Azure Monitoring and Log Analytics
-- 🎯 Focused on Infrastructure Automation and CI/CD
+> **Portfolio note:** These repositories include hands-on labs and learning projects. Documentation distinguishes implemented code from proposed enterprise improvements; deployment success and production use should be verified independently.
 
----
+## Reference architecture: secure Terraform delivery
 
-## 🛠️ Technical Skills
+```text
+Developer -> Feature Branch -> Pull Request
+                              |
+                        Format / Validate
+                              |
+                      IaC / Secret Scans
+                              |
+                         Terraform Plan
+                              |
+                     Review + Approval
+                              |
+                     Terraform Apply
+                              |
+                  Azure Resources + State
+```
 
-| Category | Technologies |
-|---|---|
-| Cloud Platform | Microsoft Azure |
-| Infrastructure as Code | Terraform, HCL |
-| CI/CD | Azure DevOps, YAML Pipelines, GitHub Actions |
-| Version Control | Git, GitHub, Azure Repos |
+**Recommended controls:** OIDC workload identity federation, least-privilege RBAC, separate state per environment, secure secret storage, and manual production approval.
+
+## Skills
+
+| Area | Technologies |
+| --- | --- |
+| Cloud | Microsoft Azure, Azure Networking, Entra ID, RBAC |
+| IaC | Terraform, HCL, reusable modules, remote backend |
+| CI/CD | Azure DevOps, GitHub Actions, Git |
 | Containers | Docker, Kubernetes, AKS, Helm |
-| Security | Checkov, tfsec, Trivy, SonarQube, Gitleaks |
-| Azure Networking | VNet, Subnet, NSG, Azure Firewall, Private Endpoint, Application Gateway |
-| Identity & Security | Microsoft Entra ID, RBAC, Managed Identity, OIDC |
-| Monitoring | Azure Monitor, Log Analytics, Application Insights |
-| Scripting | PowerShell, Bash, Python Basics |
-| Operating Systems | Linux, Windows |
+| Security | Checkov, tfsec, Gitleaks, Trivy, SonarQube |
+| Observability | Azure Monitor, Log Analytics, AMA, DCR |
+| Scripting | PowerShell, Bash |
+
+## What I'm building next
+
+1. Production-style Terraform multi-environment reference architecture with isolated state and CI checks.
+2. Azure DevOps pipeline reference with OIDC authentication, scanning, saved plans, and deployment approvals.
+3. AKS reference deployment with Helm, health probes, and container scanning.
+4. Monitoring reference with Azure Monitor, Log Analytics, DCR and alerting.
+
+I value clear READMEs, reproducible examples, safe defaults, and honest documentation of what has actually been tested.
 
 ---
-
-## 🚀 Featured Technical Projects
-
-### 1. Terraform Azure Infrastructure Automation
-
-**Technologies:** Terraform, Azure, Azure DevOps
-
-- Designed reusable Terraform Parent-Child Modules.
-- Managed separate Dev, QA, and Prod environments.
-- Implemented Azure remote state using Blob Storage.
-- Used environment-specific tfvars and state files.
-- Automated infrastructure validation and deployment.
-
-### 2. Azure DevOps CI/CD Pipeline
-
-**Technologies:** Azure DevOps, YAML, Terraform
-
-- Designed multi-stage YAML pipeline workflows.
-- Implemented Terraform Init, Validate, Plan, and Apply.
-- Integrated Azure service connections for authentication.
-- Used approval gates for controlled deployments.
-- Applied environment-specific deployment configurations.
-
-### 3. Azure Cloud Networking and Security
-
-**Technologies:** Azure VNet, NSG, Firewall, Private Endpoint
-
-- Worked with Azure networking and security components.
-- Designed hub-and-spoke networking architectures.
-- Implemented Azure RBAC and identity-based access.
-- Worked with private connectivity and network isolation.
-
----
-
-## 🔐 DevSecOps Practices
-
-- Infrastructure security scanning using Checkov and tfsec
-- Container image scanning using Trivy
-- Secret detection using Gitleaks
-- Code quality analysis using SonarQube
-- Secure authentication using OIDC and Managed Identity
-- Branch policies, pull requests, and approval workflows
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ajaykumardevops274-eng&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ajaykumardevops274-eng&layout=compact)
-
----
-
-## 🎯 Currently Focusing On
-
-- Advanced Terraform Automation
-- Azure DevOps CI/CD Pipelines
-- Azure Kubernetes Service (AKS)
-- DevSecOps Security Integration
-- Cloud Infrastructure Architecture
-- Infrastructure Monitoring and Troubleshooting
-
----
-
-## 🤝 Connect With Me
-
-💼 GitHub: [ajaykumardevops274-eng](https://github.com/ajaykumardevops274-eng)
-
-📍 Location: Gurugram, India
-
----
-
-⭐ **Building Secure, Scalable, and Automated Cloud Infrastructure**
+**Build securely. Automate reliably. Document clearly.**
